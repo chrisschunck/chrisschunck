@@ -7,7 +7,7 @@ Cursando Bacharelado em Engenharia de Software (5º/8º semestre) na FIAP, apaix
 Interessado por analise de dados e focado em me tornar desenvolvedor Full Stack.
 
 # **Projetos criados**
-## PDV Wagner Cabeleireiros
+### PDV Wagner Cabeleireiros
 
 PDV e ERP local com regras de fiscalização e tributos automatizando fluxos de trabalho 
 através de IA integrada (Ollama, Claude) 
@@ -19,12 +19,11 @@ desde o levantamento de requisitos até o deploy em VPS na hostinger
 + fluxo de caixa e insights, exportados em PDF
 Stack: Java - React - Docker - Ollama - Claude - Electron - Webhook
 
-## Site novo do Wagner Cabeleireiros(https://github.com/chrisschunck/Wagner-Cabeleireiros)
+### Site novo do Wagner Cabeleireiros(https://github.com/chrisschunck/Wagner-Cabeleireiros)(wagnercabelos.com.br)
 
 Atualização do Landing Page Wagner Cabeleireiros através dos 
 arquivos acessados no FTP do hospedador antigo e mudança de 
 usuário do dominio atualizado, atuando com DevOps e Infra
-url do site no google searh: wagnercabelos.com.br
 
 + Do levantamento de requisitos de acordo com o CEO da empresa ao deploy
 + dominio no br.registro e deploy novo na Hostinger
@@ -32,7 +31,7 @@ url do site no google searh: wagnercabelos.com.br
 + Informações modernizadas das duas Unidades do Studio  
 Stack: HTML - CSS - JavaScript
 
-## Caneta Emagrecedora ou Esporte 
+### Caneta Emagrecedora ou Esporte 
 
 Aplicação back-end com objetivo de usar Data Science com 
 teste de hipótese, algoritimo greedy, monte carlo, IC, testes de integração e regressão 
