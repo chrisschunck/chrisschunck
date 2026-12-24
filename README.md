@@ -17,6 +17,7 @@ desde o levantamento de requisitos até o deploy em VPS na hostinger
 + Chat de IA com modelo mais leve Qwen 2.5 Ollama 
 + Relatórios e painel (BI): faturamento, ticket médio, produção por profissional,
 + fluxo de caixa e insights, exportados em PDF
++ 
 Stack: Java - React - Docker - Ollama - Claude - Electron - Webhook
 
 ### Site novo Wagner Cabeleireiros (https://github.com/chrisschunck/Wagner-Cabeleireiros)
