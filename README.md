@@ -11,7 +11,7 @@ Interessado por analise de dados e focado em me tornar desenvolvedor Full Stack.
 
 PDV e ERP local com regras de fiscalização e tributos automatizando fluxos de trabalho 
 através de IA integrada (Ollama, Claude) 
-desde o levantamento de requisitos até o deploy na hostinger 
+desde o levantamento de requisitos até o deploy em VPS na hostinger 
 
 + Agenda e Comanda Online 
 + Chat de IA com modelo mais leve Qwen 2.5 Ollama 
@@ -37,8 +37,8 @@ Stack: HTML, CSS, JavaScript
 
 Aplicação back-end com objetivo de usar Data Science com 
 teste de hipótese, algoritimo greedy, monte carlo, IC, testes de integração e regressão 
-e dados através de referência bibliográficas da internet, 
-contém insights de +600 pessoas ficticias, dashboard com gráficos interados
+e os dados através de referência bibliográficas da internet, 
+contém insights de +600 usuários ficticíos, dashboard com gráficos interados 
 Stack: Python
 
 # **Tecnologias e habilidades**
