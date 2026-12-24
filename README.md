@@ -17,7 +17,7 @@ desde o levantamento de requisitos até o deploy em VPS na hostinger
 + Chat de IA com modelo mais leve Qwen 2.5 Ollama 
 + Relatórios e painel (BI): faturamento, ticket médio, produção por profissional,
 + fluxo de caixa e insights, exportados em PDF
-Stack: Java, React, Docker, Ollama, Claude, Electron, WebHook
+Stack: Java - React - Docker - Ollama - Claude - Electron - Webhook
 
 ## Site novo do Wagner Cabeleireiros 
 
@@ -31,7 +31,7 @@ url do site no google searh: wagnercabelos.com.br
 + dominio no br.registro e deploy novo na Hostinger
 + Interface Interativa para todos os usuários 
 + Informações modernizadas das duas Unidades do Studio  
-Stack: HTML, CSS, JavaScript
+Stack: HTML - CSS - JavaScript
 
 ## Caneta Emagrecedora ou Esporte 
 
