@@ -6,25 +6,40 @@ Cursando Bacharelado em Engenharia de Software (5º/8º semestre) na FIAP, apaix
 
 Interessado por analise de dados e focado em me tornar desenvolvedor Full Stack.
 
-# Projetos criados 
-
+# ##Projetos criados##
 ## PDV Wagner Cabeleireiros
-automatizando fluxos de trabalho com gestão interna 
+
+PDV e ERP local com regras de fiscalização e tributos automatizando fluxos de trabalho 
 através de IA integrada (Ollama, Claude) 
 desde o levantamento de requisitos até o deploy na hostinger 
 
++ Agenda e Comanda Online 
++ Chat de IA com modelo mais leve Qwen 2.5 Ollama 
++ Relatórios e painel (BI): faturamento, ticket médio, produção por profissional,
++ fluxo de caixa e insights, exportados em PDF
+Stack: Java, React, Docker, Ollama, Claude, Electron, WebHook
+
 ## Site novo do Wagner Cabeleireiros 
-servindo como uma landing page com stacks como HTML, JavaScript, Css
+
+Atualização do Landing Page Wagner Cabeleireiros através dos 
+arquivos acessados no FTP do hospedador antigo e mudança de 
+usuário do dominio atualizado, atuando com DevOps e Infra
 repositório: https://github.com/chrisschunck/Wagner-Cabeleireiros
-url do site no ar: wagnercabelos.com.br
-dominio no br.registro
-deploy na Hostinger 
+url do site no google searh: wagnercabelos.com.br
 
-# Caneta ou Esporte 
++ Do levantamento de requisitos de acordo com o CEO da empresa ao deploy
++ dominio no br.registro e deploy novo na Hostinger
++ Interface Interativa para todos os usuários 
++ Informações modernizadas das duas Unidades do Studio  
+Stack: HTML, CSS, JavaScript
 
-Projeto com objetivo de aplicar Data Science aplicada com 
-teste de hipótese, algoritimo greedy, IC, testes de integração e dados através de referência bibliográficas da internet, 
-contém insights, dashboard e gráficos interativos
+## Caneta Emagrecedora ou Esporte 
+
+Aplicação back-end com objetivo de usar Data Science com 
+teste de hipótese, algoritimo greedy, monte carlo, IC, testes de integração e regressão 
+e dados através de referência bibliográficas da internet, 
+contém insights de +600 pessoas ficticias, dashboard com gráficos interados
+Stack: Python
 
 # **Tecnologias e habilidades**
 <div align="left">
