@@ -19,12 +19,11 @@ desde o levantamento de requisitos até o deploy em VPS na hostinger
 + fluxo de caixa e insights, exportados em PDF
 Stack: Java - React - Docker - Ollama - Claude - Electron - Webhook
 
-## Site novo do Wagner Cabeleireiros 
+## Site novo do Wagner Cabeleireiros(https://github.com/chrisschunck/Wagner-Cabeleireiros)
 
 Atualização do Landing Page Wagner Cabeleireiros através dos 
 arquivos acessados no FTP do hospedador antigo e mudança de 
 usuário do dominio atualizado, atuando com DevOps e Infra
-repositório: https://github.com/chrisschunck/Wagner-Cabeleireiros
 url do site no google searh: wagnercabelos.com.br
 
 + Do levantamento de requisitos de acordo com o CEO da empresa ao deploy
