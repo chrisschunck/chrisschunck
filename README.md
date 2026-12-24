@@ -6,7 +6,7 @@ Cursando Bacharelado em Engenharia de Software (5º/8º semestre) na FIAP, apaix
 
 Interessado por analise de dados e focado em me tornar desenvolvedor Full Stack.
 
-# ##Projetos criados##
+# **Projetos criados**
 ## PDV Wagner Cabeleireiros
 
 PDV e ERP local com regras de fiscalização e tributos automatizando fluxos de trabalho 
