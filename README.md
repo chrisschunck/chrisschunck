@@ -17,7 +17,7 @@ desde o levantamento de requisitos até o deploy em VPS na hostinger
 + Chat de IA com modelo mais leve Qwen 2.5 Ollama 
 + Relatórios e painel (BI): faturamento, ticket médio, produção por profissional,
 + fluxo de caixa e insights, exportados em PDF
-  
+
 Stack: Java - React - Docker - Ollama - Claude - Electron - Webhook
 
 ### Site novo Wagner Cabeleireiros (https://github.com/chrisschunck/Wagner-Cabeleireiros)
@@ -29,7 +29,8 @@ usuário do dominio atualizado, atuando com DevOps e Infra
 + Do levantamento de requisitos de acordo com o CEO da empresa ao deploy
 + dominio no br.registro e deploy novo na Hostinger
 + Interface Interativa para todos os usuários 
-+ Informações modernizadas das duas Unidades do Studio  
++ Informações modernizadas das duas Unidades do Studio
+   
 Stack: HTML - CSS - JavaScript
 
 ### Caneta Emagrecedora ou Esporte (https://github.com/chrisschunck/caneta-ou-esporte)
@@ -38,6 +39,7 @@ Aplicação back-end com objetivo de usar Data Science com
 teste de hipótese, algoritimo greedy, monte carlo, IC, testes de integração e regressão 
 e os dados através de referência bibliográficas da internet, 
 contém insights de +600 usuários ficticíos, dashboard com gráficos interados 
+
 Stack: Python
 
 # **Tecnologias e habilidades**
