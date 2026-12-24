@@ -1,10 +1,30 @@
 # Christian Schunck de Almeida
 
-Cursando Bacharelado em Engenharia de Software (4º/8º semestre) na FIAP, apaixonado por esporte, tecnologia, analise de dados e tirar ideias do papel por meio de código.
+Cursando Bacharelado em Engenharia de Software (5º/8º semestre) na FIAP, apaixonado por esporte, tecnologia, analise de dados e tirar ideias do papel por meio de código.
 
 # **Sobre mim**
 
 Interessado por analise de dados e focado em me tornar desenvolvedor Full Stack.
+
+# Projetos criados 
+
+## PDV Wagner Cabeleireiros
+automatizando fluxos de trabalho com gestão interna 
+através de IA integrada (Ollama, Claude) 
+desde o levantamento de requisitos até o deploy na hostinger 
+
+## Site novo do Wagner Cabeleireiros 
+servindo como uma landing page com stacks como HTML, JavaScript, Css
+repositório: https://github.com/chrisschunck/Wagner-Cabeleireiros
+url do site no ar: wagnercabelos.com.br
+dominio no br.registro
+deploy na Hostinger 
+
+# Caneta ou Esporte 
+
+Projeto com objetivo de aplicar Data Science aplicada com 
+teste de hipótese, algoritimo greedy, IC, testes de integração e dados através de referência bibliográficas da internet, 
+contém insights, dashboard e gráficos interativos
 
 # **Tecnologias e habilidades**
 <div align="left">
