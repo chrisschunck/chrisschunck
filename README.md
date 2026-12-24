@@ -18,7 +18,7 @@ desde o levantamento de requisitos até o deploy em VPS na hostinger
 + Relatórios e painel (BI): faturamento, ticket médio, produção por profissional,
 + fluxo de caixa e insights, exportados em PDF
 
-Stack: Java - React - Docker - Ollama - Claude - Electron - Webhook
+Stack: Java - React - PostgreSQL - Docker - Ollama - Claude - Electron - Webhook
 
 ### Site novo Wagner Cabeleireiros (https://github.com/chrisschunck/Wagner-Cabeleireiros)
 
@@ -40,7 +40,7 @@ teste de hipótese, algoritimo greedy, monte carlo, IC, testes de integração e
 e os dados através de referência bibliográficas da internet, 
 contém insights de +600 usuários ficticíos, dashboard com gráficos interados 
 
-Stack: Python
+Stack: Python - CSV
 
 # **Tecnologias e habilidades**
 <div align="left">
